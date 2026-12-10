@@ -8,7 +8,7 @@ Setelah semprot, alat masuk masa jeda 5 detik supaya tidak menyemprot
 terus-menerus kalau kucing masih mondar-mandir. LED hijau menyala selama
 pompa menyemprot.
 
-Video penjelasan (60 detik): link menyusul setelah upload
+Video penjelasan (60 detik): https://www.youtube.com/shorts/RiCJb21w0Z8
 
 ## Yang dipakai
 
