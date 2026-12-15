@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://www.youtube.com/shorts/RiCJb21w0Z8
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // PengusirKucingMejaMakan — Pengusir kucing dari meja makan, otomatis
 // (ESP32 + sensor gerak PIR HC-SR501 + relay + pompa mini submersible 5V)
 // ---------------------------------------------------------------------------
